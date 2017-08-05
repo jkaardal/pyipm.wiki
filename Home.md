@@ -75,3 +75,4 @@ Here is the script as a whole when all the pieces above are put together:
 
 When this script is run, it will quickly converge to a feasible local minimum (which is the global minimum in this case). The course of the optimization is plotted in the following figure.
 
+<img src="https://github.com/jkaardal/pyipm/blob/master/example.png" widht="100">
