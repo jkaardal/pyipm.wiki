@@ -1,4 +1,4 @@
-**Example problem**
+**Example problem 1**
 
 Solve the following nonlinear, nonconvex program with pyipm.py:
 
