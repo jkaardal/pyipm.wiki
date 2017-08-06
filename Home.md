@@ -2,10 +2,14 @@
 
 Solve the following nonlinear, nonconvex program with pyipm.py:
 
+*minimize &nbsp; (1 + x - x<sup>3</sup>)<sup>2</sup> + (1.61 - [x<sup>2</sup> + y<sup>2</sup>]<sup>0.5</sup>)<sup>2</sup> (1.61 + [x<sup>2</sup> + y<sup>2</sup>]<sup>0.5</sup>)<sup>2</sup>*    
+*&nbsp;&nbsp;&nbsp;&nbsp; <sup>x, y</sup>*    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; subject to &nbsp; *y - 5&frasl;3 x + 9&frasl;20 &le; 0* and *y &ge; 0*
+<!--- These equations do not want to show up for some reason so I am commenting them out
 ![equation](http://www.sciweavers.org/tex2img.php?eq=%5Cmin_%7Bx%2C%20y%7D%20%5Cleft%281%20%2B%20x%20-%20x%5E3%5Cright%29%5E2%20%2B%20%5Cleft%281.61%20-%20%5Csqrt%7Bx%5E2%20%2B%20y%5E2%7D%5Cright%29%5E2%20%5Cleft%281.61%20%2B%20%5Csqrt%7Bx%5E2%20%2B%20y%5E2%7D%5Cright%29%5E2&bc=White&fc=Black&im=jpg&fs=12&ff=mathpazo&edit=0)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![equation](http://www.sciweavers.org/tex2img.php?eq=%5Ctext%7Bsubject%20to%20%7D%20y%20-%20%5Cfrac%7B5%7D%7B3%7D%20x%20%2B%20%5Cfrac%7B9%7D%7B20%7D%20%5Cleq%200%20%5Ctext%7B%20and%20%7D%20y%20%5Cgeq%200&bc=White&fc=Black&im=jpg&fs=12&ff=mathpazo&edit=0)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![equation](http://www.sciweavers.org/tex2img.php?eq=%5Ctext%7Bsubject%20to%20%7D%20y%20-%20%5Cfrac%7B5%7D%7B3%7D%20x%20%2B%20%5Cfrac%7B9%7D%7B20%7D%20%5Cleq%200%20%5Ctext%7B%20and%20%7D%20y%20%5Cgeq%200&bc=White&fc=Black&im=jpg&fs=12&ff=mathpazo&edit=0) --->
 
-where a nonconvex objective function is minimized subject to linear inequality constraints.
+where a nonconvex objective function is minimized subject to linear inequality constraints. (_Note: a more aesthetically pleasing rendering of the problem definition may be found at the top of the image below._)
 
 To begin with, relevant python packages need to be imported into the script namespace
 
